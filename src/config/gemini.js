@@ -14,7 +14,7 @@ import {
   const API_KEY = import.meta.env.VITE_GEMINI_API_KEY
   
   // Gemini model name
-  const MODEL_NAME = "gemini-1.5-flash";
+  const MODEL_NAME = "gemini-1.5-pro";
   
   async function runChat(prompt) {
     const genAI = new GoogleGenerativeAI(API_KEY);
